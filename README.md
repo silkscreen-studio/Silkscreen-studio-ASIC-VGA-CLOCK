@@ -53,6 +53,6 @@ Planned: a custom PCB that includes everything required to get a clock up and ru
 > ## Testbench
 ___
 
-I haven't worked on the testbenches yet, I'll work on them later, for now the VGA playground and gds viewer simulations are what show that it seems to behave correctly.
+WIP: Will be updated soon
 
 
