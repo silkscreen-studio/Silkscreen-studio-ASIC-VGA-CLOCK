@@ -308,7 +308,7 @@ wire stretch = flipflop_2_stretch;
 
 wire [9:0] px_x_m = (flip_horiz ? 639 - px_x : px_x) + glitch_offset;
 wire [12:0] px_y_m = stretch ?
-                (flip_vert ? 479 - ((((px_y) << 1) + px_y) >> 2) - 60 - (HH_MM_SS << 4) : ((((px_y) << 1) + px_y) >> 2) + 60 + (HH_MM_SS << 4)) + glitch_offset : 
+                (flip_vert ? 479 - ((((px_y) << 1) + px_y) >> 2) - 60 : ((((px_y) << 1) + px_y) >> 2) + 60)  + (HH_MM_SS << 4) + glitch_offset : 
                 (flip_vert ? 479 - px_y : px_y) + glitch_offset;
 
 
