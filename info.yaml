@@ -33,13 +33,13 @@ pinout:
   ui[7]: "SHADOW_EN"
 
   # Outputs
-  uo[0]: "R_1"
-  uo[1]: "G_1"
-  uo[2]: "B_1"
+  uo[0]: "R_1 (=> BW_out)"
+  uo[1]: "G_1 (=> BW_out)"
+  uo[2]: "B_1 (=> BW_out)"
   uo[3]: "V_SYNC"
-  uo[4]: "R_0"
-  uo[5]: "G_0"
-  uo[6]: "B_0"
+  uo[4]: "R_0 (=> BW_out_faint)"
+  uo[5]: "G_0 (=> BW_out_faint)"
+  uo[6]: "B_0 (=> BW_out_faint)"
   uo[7]: "H_SYNC"
 
   # Bidirectional pins
