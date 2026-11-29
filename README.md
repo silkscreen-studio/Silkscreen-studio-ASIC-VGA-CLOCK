@@ -15,7 +15,7 @@ An ASIC design that displays a digital clock on a VGA screen, HH:MM or HH:MM:SS 
 > ## Tile preview
 ___
 
-1x1 tile, 47% usage
+1x1 tile, 76% usage
 
 ![GDS image](docs/GDS_preview.png)
 
